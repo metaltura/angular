@@ -1,5 +1,7 @@
 # metaltura/angular
 
+> **Dépôt archivé.** La bibliothèque metaltura tient maintenant dans un seul dépôt, [`metaltura/library`](https://github.com/metaltura/library), à partir de son étiquette [`v3.0.0`](https://github.com/metaltura/library/tree/v3.0.0) (PLAT-1780). Ce dépôt reste lisible à ses étiquettes `v1.0.0` à `v2.1.0`.
+
 Le vocabulaire Angular, qui hérite de la partie « page unique » du métamodèle d'application. Le dépôt `spring-angular` le relie à Spring.
 
 ## Ce qu'il contient
